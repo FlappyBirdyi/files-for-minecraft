@@ -1,0 +1,37 @@
+CENTRAL CITY — BILLBOARD REKLAMOWY (OpenComputers, Minecraft 1.12.2)
+
+Cztery pliki OCAD1:
+advert1.txt — Świąteczny Jazz (27 XII, 19:00)
+advert2.txt — Central Mall (29 XII, 12:00)
+advert3.txt — Auta u Maksa
+advert4.txt — Drogi państwowe
+
+Format: obraz 160 × 100 pikseli, 64 kolory na reklamę.
+Program advert.lua odwzorowuje piksele znakami półblokowymi i rotuje
+reklamy co 15 sekund (czas rysowania nie jest liczony do postoju).
+Na wersjach obsługujących bufor GPU przełączenie odbywa się z bufora.
+Na starszych wersjach widać stopniowe rysowanie wierszy.
+
+INSTALACJA Z GITHUBA:
+1. Rozpakuj ZIP. Utwórz własne publiczne repozytorium GitHub, np. metro-ads.
+   Wrzuć do głównego katalogu: advert.lua oraz advert1.txt ... advert4.txt.
+   Zatwierdź (Commit changes). Nie umieszczaj tam prywatnych danych.
+2. Upewnij się, że pliki są na gałęzi main (albo zmień nazwę gałęzi w URL).
+3. Na komputerze REKLAMOWYM w OpenOS (nie w interpreterze lua):
+   cd /home
+   wget https://raw.githubusercontent.com/TWOJ_LOGIN/metro-ads/main/advert.lua /home/advert.lua
+   advert.lua https://raw.githubusercontent.com/TWOJ_LOGIN/metro-ads/main/
+   Zastąp TWOJ_LOGIN swoim loginem, metro-ads nazwą repozytorium.
+4. Program pobierze i zweryfikuje pliki, zapisze je na dysku i zacznie
+   odtwarzać reklamy. Co 5 minut sprawdzi wersje w repozytorium.
+   Jeżeli internet przestanie działać, wyświetli ostatnie poprawne pliki.
+5. Możesz również pobrać wszystkie cztery pliki przez wget osobno do
+   /home i wywołać po prostu advert.lua — wtedy nie sprawdza aktualizacji.
+
+Reklamy będą widoczne na wspólnym ekranie w świecie Minecraft,
+o ile komputer i ekran są aktywne i załadowane.
+Program nie jest związany z metro.lua ani board.lua. Zainstaluj go
+na osobnym komputerze billboardu. GPU i Screen Tier 3 zalecane.
+Karta Internet Card i OpenOS są potrzebne do pobierania danych.
+Kod sprawdzono składniowo i w symulacji renderowania, nie w grze:
+dostępność bufora VRAM i czas odświeżania zależą od wersji moda.
